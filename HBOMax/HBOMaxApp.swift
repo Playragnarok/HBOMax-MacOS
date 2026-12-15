@@ -1,13 +1,14 @@
 import SwiftUI
 
 @main
-struct HBOMax: App {
+struct HBOMaxApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
         }
-        // นำการซ่อน Title Bar ออก เพื่อให้สามารถลากหน้าต่างและใช้งานปุ่มย่อ/ขยายได้ปกติ
-        .defaultSize(width: 1280, height: 720)
+        // กำหนดขนาดหน้าต่างเริ่มต้นที่ 1120x630 (สัดส่วน 16:9)
+        .defaultSize(width: 1120, height: 630)
+        // ให้หน้าต่างยืดหยุ่นตามเนื้อหาภายใน
         .windowResizability(.contentSize)
     }
 }
